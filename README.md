@@ -107,7 +107,9 @@ Each algorithm gets its own copy of the same process list. That keeps changes fr
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=UMER-CS07&amp;hide_border=true&amp;background=10132D&amp;ring=71F4E8&amp;fire=FF81C5&amp;currStreakLabel=71F4E8&amp;sideLabels=CFD2EC&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=BCABFF" alt="GitHub contribution streak for UMER-CS07">
 </p>
 
+<p align="center">
 <a href="https://umer-cs07.github.io/"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/UMER-CS07/UMER-CS07/main/assets/nightfall.png">
   <img width="100%" src="./assets/nightfall.gif" alt="Explore Mehar Umer’s portfolio at umer-cs07.github.io">
 </picture></a>
+</p>
